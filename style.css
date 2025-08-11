@@ -1,0 +1,65 @@
+.container{
+    height:700px;
+    width:700px;
+    border:2px solid black;
+    display:flex;
+}
+.img{
+    height:700px;
+    width:700px;
+    opacity:0.7;
+    border: 2px solid black;
+}
+.regform{
+    height:700px;
+    width:700px;
+    border: 1px solid black;
+    padding-left:20px;
+}
+h2{
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size:40px;
+    font-style:italic;
+    color:darkslategray;
+    text-shadow: 2px 2px 8px black;
+    
+}
+/*#s,#u{
+    color:darkred;
+}
+#n,#p{
+    color: red;
+}
+#i,#g{
+    color:chartreuse;
+}*/
+/*h3{
+    font-family:Arial, Helvetica, sans-serif;
+    font-size:40px;
+    font-style:italic;
+    color:hotpink;
+}*/
+#Fullname,#Email,#Username,#Password,#Rpassword{
+    margin-top: 1px;
+}
+.btn{
+    margin-top:25px;
+    display:flex;
+    justify-content: space-evenly;
+}
+a{
+    text-decoration: none;
+    color:black;
+    font-weight: bolder;
+}
+#btn1{
+    height:30px;
+    width:100px;
+    background: grey;
+    border-radius:50px;
+}
+#btn2{
+    padding-top:5px;
+}
+
+ 
